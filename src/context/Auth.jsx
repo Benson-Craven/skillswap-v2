@@ -1,6 +1,6 @@
 // src/Auth.jsx
 import { useState, useEffect } from 'react';
-import { supabase } from './helper/supabaseClient';
+import { supabase } from '../services/supabase/supabaseClient';
 
 export default function Auth() {
   const [email, setEmail] = useState('');

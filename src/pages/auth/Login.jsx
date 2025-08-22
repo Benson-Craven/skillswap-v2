@@ -1,8 +1,6 @@
 import React, { useState } from "react";
-import { supabase } from "../helper/supabaseClient";
+import { supabase } from "../../services/supabase/supabaseClient";
 import { Link, useNavigate } from "react-router-dom";
-
-
 
 function Login() {
   const navigate = useNavigate();
@@ -80,8 +78,20 @@ function Login() {
 
         <div className="mt-8 text-center text-gray-700">
           Don't have an account?{" "}
-          <Link to="/register" className="text-indigo-600 hover:underline font-semibold">
+          <Link
+            to="/register"
+            className="text-indigo-600 hover:underline font-semibold"
+          >
             Sign Up
+          </Link>
+        </div>
+
+        <div className="mt-4 text-center text-gray-500">
+          <Link
+            to="/forgot-password"
+            className="text-indigo-600 hover:text-indigo-700"
+          >
+            Forgotten your password?
           </Link>
         </div>
       </div>
